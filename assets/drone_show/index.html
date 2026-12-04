@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#010207">
+  <title>Drone show</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Animated drone light show"></canvas>
+  <section id="welcome" class="welcome" hidden>
+    <div class="welcome-card">
+      <div class="eyebrow">A LITTLE NIGHT MAGIC</div>
+      <h1>Drone Show Portrait</h1>
+      <p>Turn a photo into a sky full of glowing drones. Your photo stays on this computer.</p>
+      <label class="name-label" for="welcomeName">Name in lights (optional)</label>
+      <input id="welcomeName" maxlength="24" placeholder="YOUR NAME" value="YOUR NAME">
+      <button id="chooseWelcome" class="choose">Choose a photo</button>
+      <p class="drop-hint">or drop one anywhere on this page</p>
+    </div>
+  </section>
+  <input id="fileInput" type="file" accept="image/*" hidden>
+  <nav class="controls" aria-label="Show controls">
+    <button data-action="photo" title="Choose photo (U)" aria-label="Choose photo">
+      <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+    </button>
+    <button data-action="name" title="Change name (N)" aria-label="Change name">
+      <svg viewBox="0 0 24 24"><path d="M2.5 4v3h5v12h3V7h5V4h-13zm19 5h-9v3h3v7h3v-7h3V9z"/></svg>
+    </button>
+    <button data-action="replay" title="Replay (R)" aria-label="Replay">
+      <svg viewBox="0 0 24 24"><path d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></svg>
+    </button>
+    <button data-action="save" title="Save portrait (S)" aria-label="Save portrait">
+      <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+    </button>
+    <button data-action="sound" title="Toggle sound (M)" aria-label="Toggle sound" id="soundButton">
+      <svg id="soundIcon" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+    </button>
+  </nav>
+  <script src="photo.js"></script>
+  <script src="drone-show.js"></script>
+</body>
+</html>
