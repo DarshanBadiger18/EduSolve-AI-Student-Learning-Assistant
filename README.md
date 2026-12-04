@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# EduSolve AI
 
 EduSolve AI is a Streamlit study companion for students. It provides an AI tutor, subject-focused learning, saved conversations, and question answering over uploaded PDFs. Student accounts and study data are stored locally in SQLite, files are kept in the configured uploads folder, and PDF search indexes are stored locally in ChromaDB.
@@ -260,3 +261,7 @@ Back up the SQLite database, upload directory, and vector-store directory togeth
 4. Add the language instruction used by `language_name()` so Gemini answers in that language.
 
 Keep translation keys stable and use `{placeholder}` fields where translated messages need values.
+=======
+# EduSolve-AI-Student-Learning-Assistant
+An AI-powered student learning platform built with Python and Streamlit, featuring a Gemini-powered AI tutor, subject-focused learning, PDF-based question answering using RAG and ChromaDB, multilingual support, conversation history, and an interactive drone light show intro.
+>>>>>>> 310395fe4c7c9b0b367132d46227ea32c5998145
